@@ -1,0 +1,9 @@
+CivicCalc
+Copyright 2026 Praniil Nagaraj
+
+The project draws on the source-specific calculator architecture documented by
+Dëshmi, copyright 2026 Dr. Tharun Reddy Kandukuri and Niteesh Kumar Reddy.
+Reference: https://github.com/Tharun2075/deshmi/tree/bc32354ea174e38219dc25da7f67985c8e2c1fd1
+
+The included readers are independent implementations. This distribution
+contains invented fixtures. Dependencies retain their respective licenses.
